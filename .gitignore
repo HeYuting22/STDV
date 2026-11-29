@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/output/
+/results/
+/evaluation/
+/data/
+/pretrained_models/
+*.pth
+*.pth.tar
+*.log

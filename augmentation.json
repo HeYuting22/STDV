@@ -1,0 +1,9 @@
+{
+  "brightness_channels": "all165",
+  "brightness_jitter": 0.1,
+  "postcrop_flip_probability": 0.0,
+  "gray_probability": 0.0,
+  "center_jitter": 3.0,
+  "scale_jitter": 0.25,
+  "variant": "single_flip"
+}
